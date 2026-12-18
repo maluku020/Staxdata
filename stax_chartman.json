@@ -1,14 +1,14 @@
 {
  "stax_chartman": 1,
- "datum": "2026-12-17",
+ "datum": "2026-12-19",
  "lijst": "top30",
  "volglijst_datum": "2026-12-08",
  "markt": {
-  "fear_greed": 32.0285714285714,
+  "fear_greed": 40.4285714285714,
   "label": "fear",
-  "week_eerder": 24.4857142857143,
-  "vix": 20.38,
-  "tijdstip": "CNN 2026-12-17T21:54:07+00:00 (22:54 NL); VIX Yahoo ^VIX 2026-12-17T21:15:01Z",
+  "week_eerder": 27.8,
+  "vix": 17.39,
+  "tijdstip": "CNN 2026-12-18T22:51:40+00:00 (23:51 NL); VIX Yahoo ^VIX 2026-12-18T21:15:01Z",
   "bron": "CNN Fear & Greed (https://production.dataviz.cnn.io/index/fearandgreed/graphdata) + VIX (Yahoo ^VIX)"
  },
  "aandelen": [
@@ -27,7 +27,7 @@
    "waarschuwing_boven": 536.26,
    "betrouwbaarheid": "Hoog",
    "oordeel": "EERST CONTROLEREN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-21",
    "waarschuwingen": [],
    "cijfers": "2026-11-17"
@@ -47,7 +47,7 @@
    "waarschuwing_boven": 342.26,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-18",
    "waarschuwingen": [],
    "cijfers": "2026-11-12"
@@ -67,7 +67,7 @@
    "waarschuwing_boven": 349.52,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [],
    "cijfers": "2027-02-01"
@@ -87,7 +87,7 @@
    "waarschuwing_boven": 233.58,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [],
    "cijfers": "2027-01-27"
@@ -107,7 +107,7 @@
    "waarschuwing_boven": 72.02,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN (bijna)",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "tweede bron wijkt af: FCF 7.4%"
@@ -129,7 +129,7 @@
    "waarschuwing_boven": 553.28,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [],
    "cijfers": "2026-12-09"
@@ -149,7 +149,7 @@
    "waarschuwing_boven": 181.78,
    "betrouwbaarheid": "Laag",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "tweede bron wijkt af: FCF 16.0%",
@@ -172,7 +172,7 @@
    "waarschuwing_boven": 371.82,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [
     "bijzondere cijfers: genormaliseerde FCF (cyclisch)"
@@ -194,7 +194,7 @@
    "waarschuwing_boven": 197.74,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [
     "bijzondere cijfers: genormaliseerde FCF (cyclisch)"
@@ -216,7 +216,7 @@
    "waarschuwing_boven": 132.42,
    "betrouwbaarheid": "Laag",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "tweede bron wijkt af: FCF 9.8%",
@@ -239,7 +239,7 @@
    "waarschuwing_boven": 274.88,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-07",
    "waarschuwingen": [],
    "cijfers": "2026-11-03"
@@ -258,8 +258,8 @@
    "waarschuwing_onder": 87.03,
    "waarschuwing_boven": 261.1,
    "betrouwbaarheid": "Middel",
-   "oordeel": "KOPEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel": "WACHTEN (bijna)",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-13",
    "waarschuwingen": [
     "SBC is 32% van FCF"
@@ -281,7 +281,7 @@
    "waarschuwing_boven": 1201.0,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-16",
    "waarschuwingen": [
     "genormaliseerde FCF (eenmalige piek)"
@@ -303,7 +303,7 @@
    "waarschuwing_boven": 867.76,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-07",
    "waarschuwingen": [
     "tweede bron wijkt af: aandelen 9.1%"
@@ -325,7 +325,7 @@
    "waarschuwing_boven": 278.38,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [
     "bijzondere cijfers: aangepaste (non-GAAP) winst na overname (overnames TTM $0,43 mld; trailing P/E 64,8 tegen forward 16,5)"
@@ -347,7 +347,7 @@
    "waarschuwing_boven": 106.74,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-10",
    "waarschuwingen": [],
    "cijfers": "2027-02-03"
@@ -367,7 +367,7 @@
    "waarschuwing_boven": 15.64,
    "betrouwbaarheid": "Laag",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "zeer gevoelig voor aannames (bandbreedte 64%)",
@@ -390,7 +390,7 @@
    "waarschuwing_boven": 212.22,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-29",
    "waarschuwingen": [
     "SBC is 31% van FCF"
@@ -411,8 +411,8 @@
    "waarschuwing_onder": 14.06,
    "waarschuwing_boven": 42.18,
    "betrouwbaarheid": "Hoog",
-   "oordeel": "EERST CONTROLEREN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel": "KOPEN",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [],
    "cijfers": "2026-11-17"
@@ -432,7 +432,7 @@
    "waarschuwing_boven": 177.14,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-29",
    "waarschuwingen": [],
    "cijfers": "2027-02-04"
@@ -452,7 +452,7 @@
    "waarschuwing_boven": 360.28,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [],
    "cijfers": "2026-12-03"
@@ -472,7 +472,7 @@
    "waarschuwing_boven": 367.42,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-29",
    "waarschuwingen": [
     "zeer gevoelig voor aannames (bandbreedte 53%)"
@@ -494,7 +494,7 @@
    "waarschuwing_boven": 894.86,
    "betrouwbaarheid": "Middel",
    "oordeel": "EERST CONTROLEREN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-29",
    "waarschuwingen": [
     "zeer gevoelig voor aannames (bandbreedte 53%)"
@@ -516,7 +516,7 @@
    "waarschuwing_boven": 380.78,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [],
    "cijfers": "2027-01-20"
@@ -536,7 +536,7 @@
    "waarschuwing_boven": 285.96,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-11-13",
    "waarschuwingen": [],
    "cijfers": "2027-02-04"
@@ -556,7 +556,7 @@
    "waarschuwing_boven": 23.08,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "SBC is 33% van FCF"
@@ -578,7 +578,7 @@
    "waarschuwing_boven": 173.82,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "SBC is 32% van FCF"
@@ -600,7 +600,7 @@
    "waarschuwing_boven": 360.04,
    "betrouwbaarheid": "Hoog",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [],
    "cijfers": "2027-01-28"
@@ -620,7 +620,7 @@
    "waarschuwing_boven": 173.4,
    "betrouwbaarheid": "Laag",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-12-08",
    "waarschuwingen": [
     "tweede bron wijkt af: FCF 15.3%",
@@ -644,7 +644,7 @@
    "waarschuwing_boven": 449.24,
    "betrouwbaarheid": "Middel",
    "oordeel": "WACHTEN",
-   "oordeel_datum": "2026-12-17",
+   "oordeel_datum": "2026-12-18",
    "waarderingsdatum": "2026-10-29",
    "waarschuwingen": [
     "SBC is 30% van FCF"
